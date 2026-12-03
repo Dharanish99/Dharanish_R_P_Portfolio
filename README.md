@@ -1,5 +1,7 @@
 # Dharanish R P — AI & Machine Learning Engineer
 
+[**Placement and demo guide**](docs/PLACEMENT_GUIDE.md)
+
 A portfolio about practical intelligence, local AI, computer vision, and the systems that connect models with people.
 
 ## Run locally
